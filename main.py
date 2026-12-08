@@ -6,7 +6,7 @@ from pathlib import Path
 LINE = (
     "Our daily standup has run so long that the intern hired to take "
     "notes now leads it — and her first item was asking whatever "
-    "happened to the project."
+    "happened to the project we were standing up for."
 )
 
 
